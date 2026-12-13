@@ -1,0 +1,7 @@
+[
+  {"name": "Oracle Cloud", "url": "https://www.oracle.com/cloud/free/", "quota": "Always Free VMs", "card_required": true},
+  {"name": "Cloudflare Workers", "url": "https://workers.cloudflare.com/", "quota": "100k requests/day", "card_required": false},
+  {"name": "Back4App", "url": "https://www.back4app.com/pricing/container-as-a-service", "quota": "0.25 CPU / 256MB container", "card_required": false},
+  {"name": "Railway", "url": "https://railway.com/pricing", "quota": "$1/month usage", "card_required": false},
+  {"name": "Alwaysdata", "url": "https://www.alwaysdata.com/", "quota": "1GB shared hosting with SSH", "card_required": false}
+]
